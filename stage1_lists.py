@@ -1,0 +1,16 @@
+imagery_types = ["eos","ryker","3'rd party","helios","test"]
+print(imagery_types)
+print((imagery_types[0]))
+print(imagery_types[-1])
+print(len(imagery_types))
+imagery_types.append("drone")
+print(imagery_types)
+print(len(imagery_types))
+print(imagery_types[:3])
+print(imagery_types[4:])
+flight_altitudes = [120,250,80,400,150,310]
+print(max(flight_altitudes))
+print(min(flight_altitudes))
+print(sum(flight_altitudes))
+average_altitude=sum(flight_altitudes)/len(flight_altitudes)
+print(f"average altitude: {average_altitude}")
